@@ -1,0 +1,43 @@
+seed: 42
+
+paths:
+  raw_dir: data/raw
+  artifacts_dir: artifacts
+  metrics_dir: results/metrics
+  figures_dir: results/figures
+
+split:
+  test_size: 0.2            # same stratified holdout as the original notebook
+
+cv:
+  n_splits: 5
+  spatial_group: geo_level_1_id
+
+triage:
+  anchors: [1.0, 50.5, 100.0]
+  cuts: [33.3, 66.6]
+  target_recall: 0.90
+
+# defaults = the original LightGBM settings, same rounds / learning rate for the others
+models:
+  lightgbm: {n_estimators: 1000, learning_rate: 0.05, num_leaves: 31}
+  xgboost: {n_estimators: 1000, learning_rate: 0.05, max_depth: 6}
+  catboost: {iterations: 1000, learning_rate: 0.05, depth: 6}
+  random_forest: {n_estimators: 200, min_samples_leaf: 3}
+  logistic_regression: {C: 1.0, max_iter: 2000}
+  majority: {}
+
+# CatBoost isn't tuned: one fit at tuned-size settings took ~25 min on my laptop
+tuning:
+  models: [lightgbm, xgboost]
+  n_trials: 25
+  timeout_s: 3600
+  inner_val_size: 0.2
+  max_rounds: 3000
+  early_stopping_rounds: 100
+
+primary_model: lightgbm
+
+interpret:
+  shap_sample: 5000
+  interaction_sample: 1000   # slow (~1.5 h with the tuned model)

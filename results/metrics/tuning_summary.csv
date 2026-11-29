@@ -1,0 +1,3 @@
+model,best_val_log_loss,trials_completed,search_seconds
+lightgbm,0.5712954541775406,25,1740.4
+xgboost,0.5745830729847722,25,1106.2

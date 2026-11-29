@@ -1,0 +1,457 @@
+model,feature,grade,mean_abs_shap,label
+lightgbm_tuned,geo_level_1_id,1,0.9143160134102072,Region (geo level 1)
+lightgbm_tuned,geo_level_2_id,1,0.2587552192552668,Sub-region (geo level 2)
+lightgbm_tuned,geo_level_3_id,1,0.14542139920894062,Locality (geo level 3)
+lightgbm_tuned,count_floors_pre_eq,1,0.17928620506509177,Number of floors
+lightgbm_tuned,age,1,0.4237829577927844,Building age (years)
+lightgbm_tuned,area_percentage,1,0.06069872893893544,Footprint area (normalized)
+lightgbm_tuned,height_percentage,1,0.08795349248593698,Height (normalized)
+lightgbm_tuned,land_surface_condition,1,0.04575540990172287,Land surface condition
+lightgbm_tuned,foundation_type,1,0.2167188439013793,Foundation type
+lightgbm_tuned,roof_type,1,0.06366594787225537,Roof type
+lightgbm_tuned,ground_floor_type,1,0.08702087647537228,Ground floor type
+lightgbm_tuned,other_floor_type,1,0.10267366166798801,Upper floor type
+lightgbm_tuned,position,1,0.0384562669769051,Position
+lightgbm_tuned,plan_configuration,1,0.007140852893410739,Plan configuration
+lightgbm_tuned,has_superstructure_adobe_mud,1,0.09417605164398477,Superstructure: adobe/mud
+lightgbm_tuned,has_superstructure_mud_mortar_stone,1,0.26735379583445135,Superstructure: mud-mortar stone
+lightgbm_tuned,has_superstructure_stone_flag,1,0.07081464734844067,Superstructure: stone
+lightgbm_tuned,has_superstructure_cement_mortar_stone,1,0.0027605704910986266,Superstructure: cement-mortar stone
+lightgbm_tuned,has_superstructure_mud_mortar_brick,1,0.022098545420509482,Superstructure: mud-mortar brick
+lightgbm_tuned,has_superstructure_cement_mortar_brick,1,0.03247999867109694,Superstructure: cement-mortar brick
+lightgbm_tuned,has_superstructure_timber,1,0.047891630646050495,Superstructure: timber
+lightgbm_tuned,has_superstructure_bamboo,1,0.009480055397790312,Superstructure: bamboo
+lightgbm_tuned,has_superstructure_rc_non_engineered,1,0.008293671382845884,"Superstructure: RC, non-engineered"
+lightgbm_tuned,has_superstructure_rc_engineered,1,0.008910892686727642,"Superstructure: RC, engineered"
+lightgbm_tuned,has_superstructure_other,1,0.007239936271190058,Superstructure: other
+lightgbm_tuned,legal_ownership_status,1,0.007237751706227556,Legal ownership status
+lightgbm_tuned,count_families,1,0.079736700457472,Families living in building
+lightgbm_tuned,has_secondary_use,1,0.009489039325617187,Has secondary use
+lightgbm_tuned,has_secondary_use_agriculture,1,0.01654612478771661,Secondary use: agriculture
+lightgbm_tuned,has_secondary_use_hotel,1,0.005320413971718183,Secondary use: hotel
+lightgbm_tuned,has_secondary_use_rental,1,0.003480615577080644,Secondary use: rental
+lightgbm_tuned,has_secondary_use_institution,1,0.0001761143789360458,Secondary use: institution
+lightgbm_tuned,has_secondary_use_school,1,0.00013596510550877524,Secondary use: school
+lightgbm_tuned,has_secondary_use_industry,1,0.001201911941222372,Secondary use: industry
+lightgbm_tuned,has_secondary_use_health_post,1,2.1271563768569795e-05,Secondary use: health post
+lightgbm_tuned,has_secondary_use_gov_office,1,0.00010042256276190142,Secondary use: government office
+lightgbm_tuned,has_secondary_use_use_police,1,5.9042094437549816e-05,Secondary use: police
+lightgbm_tuned,has_secondary_use_other,1,0.0014077482133310875,Secondary use: other
+lightgbm_tuned,geo_level_1_id,2,0.2723104237512554,Region (geo level 1)
+lightgbm_tuned,geo_level_2_id,2,0.13053395647635319,Sub-region (geo level 2)
+lightgbm_tuned,geo_level_3_id,2,0.06850425383094841,Locality (geo level 3)
+lightgbm_tuned,count_floors_pre_eq,2,0.023163293677975396,Number of floors
+lightgbm_tuned,age,2,0.035449416783157696,Building age (years)
+lightgbm_tuned,area_percentage,2,0.056229839406024135,Footprint area (normalized)
+lightgbm_tuned,height_percentage,2,0.031306251860929,Height (normalized)
+lightgbm_tuned,land_surface_condition,2,0.012828454293712793,Land surface condition
+lightgbm_tuned,foundation_type,2,0.0159965016585641,Foundation type
+lightgbm_tuned,roof_type,2,0.01869654020570349,Roof type
+lightgbm_tuned,ground_floor_type,2,0.018072624565342303,Ground floor type
+lightgbm_tuned,other_floor_type,2,0.0670574409561496,Upper floor type
+lightgbm_tuned,position,2,0.03924307738349279,Position
+lightgbm_tuned,plan_configuration,2,0.00866510536891189,Plan configuration
+lightgbm_tuned,has_superstructure_adobe_mud,2,0.010784156021056283,Superstructure: adobe/mud
+lightgbm_tuned,has_superstructure_mud_mortar_stone,2,0.024059917246857212,Superstructure: mud-mortar stone
+lightgbm_tuned,has_superstructure_stone_flag,2,0.0037833752000363823,Superstructure: stone
+lightgbm_tuned,has_superstructure_cement_mortar_stone,2,0.008339313143715112,Superstructure: cement-mortar stone
+lightgbm_tuned,has_superstructure_mud_mortar_brick,2,0.024637206979013206,Superstructure: mud-mortar brick
+lightgbm_tuned,has_superstructure_cement_mortar_brick,2,0.024461313456079988,Superstructure: cement-mortar brick
+lightgbm_tuned,has_superstructure_timber,2,0.01751302658806169,Superstructure: timber
+lightgbm_tuned,has_superstructure_bamboo,2,0.006855134326111717,Superstructure: bamboo
+lightgbm_tuned,has_superstructure_rc_non_engineered,2,0.0030193985289372347,"Superstructure: RC, non-engineered"
+lightgbm_tuned,has_superstructure_rc_engineered,2,0.005343696762146402,"Superstructure: RC, engineered"
+lightgbm_tuned,has_superstructure_other,2,0.002519190436748958,Superstructure: other
+lightgbm_tuned,legal_ownership_status,2,0.004758519781746601,Legal ownership status
+lightgbm_tuned,count_families,2,0.015746430099096168,Families living in building
+lightgbm_tuned,has_secondary_use,2,0.022597213977274374,Has secondary use
+lightgbm_tuned,has_secondary_use_agriculture,2,0.013884261279241812,Secondary use: agriculture
+lightgbm_tuned,has_secondary_use_hotel,2,0.001984410261615272,Secondary use: hotel
+lightgbm_tuned,has_secondary_use_rental,2,0.0004694999315095927,Secondary use: rental
+lightgbm_tuned,has_secondary_use_institution,2,5.6339884022558204e-05,Secondary use: institution
+lightgbm_tuned,has_secondary_use_school,2,0.00012733041685382806,Secondary use: school
+lightgbm_tuned,has_secondary_use_industry,2,0.00015435940406636518,Secondary use: industry
+lightgbm_tuned,has_secondary_use_health_post,2,0.00014797239521442627,Secondary use: health post
+lightgbm_tuned,has_secondary_use_gov_office,2,0.0001447919524785457,Secondary use: government office
+lightgbm_tuned,has_secondary_use_use_police,2,9.467097314834052e-06,Secondary use: police
+lightgbm_tuned,has_secondary_use_other,2,0.0005854722616182834,Secondary use: other
+lightgbm_tuned,geo_level_1_id,3,0.5866413408513805,Region (geo level 1)
+lightgbm_tuned,geo_level_2_id,3,0.16559709272963946,Sub-region (geo level 2)
+lightgbm_tuned,geo_level_3_id,3,0.08126789862545125,Locality (geo level 3)
+lightgbm_tuned,count_floors_pre_eq,3,0.031671476846596235,Number of floors
+lightgbm_tuned,age,3,0.13585915653755415,Building age (years)
+lightgbm_tuned,area_percentage,3,0.07560097945480194,Footprint area (normalized)
+lightgbm_tuned,height_percentage,3,0.037219541636154756,Height (normalized)
+lightgbm_tuned,land_surface_condition,3,0.015390496321463385,Land surface condition
+lightgbm_tuned,foundation_type,3,0.16655015393252356,Foundation type
+lightgbm_tuned,roof_type,3,0.07721931711644395,Roof type
+lightgbm_tuned,ground_floor_type,3,0.17162630463214465,Ground floor type
+lightgbm_tuned,other_floor_type,3,0.04990298954224027,Upper floor type
+lightgbm_tuned,position,3,0.04996022842133994,Position
+lightgbm_tuned,plan_configuration,3,0.026813245397396202,Plan configuration
+lightgbm_tuned,has_superstructure_adobe_mud,3,0.008776595177463521,Superstructure: adobe/mud
+lightgbm_tuned,has_superstructure_mud_mortar_stone,3,0.10166337049924783,Superstructure: mud-mortar stone
+lightgbm_tuned,has_superstructure_stone_flag,3,0.01289139605736126,Superstructure: stone
+lightgbm_tuned,has_superstructure_cement_mortar_stone,3,0.01220683356598869,Superstructure: cement-mortar stone
+lightgbm_tuned,has_superstructure_mud_mortar_brick,3,0.017683669528664462,Superstructure: mud-mortar brick
+lightgbm_tuned,has_superstructure_cement_mortar_brick,3,0.09521334166275255,Superstructure: cement-mortar brick
+lightgbm_tuned,has_superstructure_timber,3,0.039155734771718485,Superstructure: timber
+lightgbm_tuned,has_superstructure_bamboo,3,0.014590416911314614,Superstructure: bamboo
+lightgbm_tuned,has_superstructure_rc_non_engineered,3,0.014441466833710939,"Superstructure: RC, non-engineered"
+lightgbm_tuned,has_superstructure_rc_engineered,3,0.017439673715414435,"Superstructure: RC, engineered"
+lightgbm_tuned,has_superstructure_other,3,0.005673564978917552,Superstructure: other
+lightgbm_tuned,legal_ownership_status,3,0.005663085837254632,Legal ownership status
+lightgbm_tuned,count_families,3,0.013828994301662012,Families living in building
+lightgbm_tuned,has_secondary_use,3,0.04124978109586372,Has secondary use
+lightgbm_tuned,has_secondary_use_agriculture,3,0.0048237905286125865,Secondary use: agriculture
+lightgbm_tuned,has_secondary_use_hotel,3,0.004465698552101391,Secondary use: hotel
+lightgbm_tuned,has_secondary_use_rental,3,0.004852572165847771,Secondary use: rental
+lightgbm_tuned,has_secondary_use_institution,3,0.000892758505011734,Secondary use: institution
+lightgbm_tuned,has_secondary_use_school,3,0.00022722329766618294,Secondary use: school
+lightgbm_tuned,has_secondary_use_industry,3,0.00016343836337481585,Secondary use: industry
+lightgbm_tuned,has_secondary_use_health_post,3,0.00023779324543844144,Secondary use: health post
+lightgbm_tuned,has_secondary_use_gov_office,3,0.0004576809704142684,Secondary use: government office
+lightgbm_tuned,has_secondary_use_use_police,3,1.6663996376001223e-06,Secondary use: police
+lightgbm_tuned,has_secondary_use_other,3,0.0019960225901267795,Secondary use: other
+lightgbm_tuned,geo_level_1_id,all,1.7732677780128432,Region (geo level 1)
+lightgbm_tuned,geo_level_2_id,all,0.5548862684612594,Sub-region (geo level 2)
+lightgbm_tuned,geo_level_3_id,all,0.2951935516653403,Locality (geo level 3)
+lightgbm_tuned,count_floors_pre_eq,all,0.2341209755896634,Number of floors
+lightgbm_tuned,age,all,0.5950915311134963,Building age (years)
+lightgbm_tuned,area_percentage,all,0.1925295477997615,Footprint area (normalized)
+lightgbm_tuned,height_percentage,all,0.15647928598302074,Height (normalized)
+lightgbm_tuned,land_surface_condition,all,0.07397436051689904,Land surface condition
+lightgbm_tuned,foundation_type,all,0.3992654994924669,Foundation type
+lightgbm_tuned,roof_type,all,0.1595818051944028,Roof type
+lightgbm_tuned,ground_floor_type,all,0.27671980567285925,Ground floor type
+lightgbm_tuned,other_floor_type,all,0.21963409216637786,Upper floor type
+lightgbm_tuned,position,all,0.1276595727817378,Position
+lightgbm_tuned,plan_configuration,all,0.04261920365971883,Plan configuration
+lightgbm_tuned,has_superstructure_adobe_mud,all,0.11373680284250456,Superstructure: adobe/mud
+lightgbm_tuned,has_superstructure_mud_mortar_stone,all,0.3930770835805564,Superstructure: mud-mortar stone
+lightgbm_tuned,has_superstructure_stone_flag,all,0.08748941860583831,Superstructure: stone
+lightgbm_tuned,has_superstructure_cement_mortar_stone,all,0.023306717200802428,Superstructure: cement-mortar stone
+lightgbm_tuned,has_superstructure_mud_mortar_brick,all,0.06441942192818714,Superstructure: mud-mortar brick
+lightgbm_tuned,has_superstructure_cement_mortar_brick,all,0.15215465378992948,Superstructure: cement-mortar brick
+lightgbm_tuned,has_superstructure_timber,all,0.10456039200583067,Superstructure: timber
+lightgbm_tuned,has_superstructure_bamboo,all,0.030925606635216644,Superstructure: bamboo
+lightgbm_tuned,has_superstructure_rc_non_engineered,all,0.025754536745494057,"Superstructure: RC, non-engineered"
+lightgbm_tuned,has_superstructure_rc_engineered,all,0.03169426316428848,"Superstructure: RC, engineered"
+lightgbm_tuned,has_superstructure_other,all,0.015432691686856568,Superstructure: other
+lightgbm_tuned,legal_ownership_status,all,0.01765935732522879,Legal ownership status
+lightgbm_tuned,count_families,all,0.10931212485823018,Families living in building
+lightgbm_tuned,has_secondary_use,all,0.07333603439875527,Has secondary use
+lightgbm_tuned,has_secondary_use_agriculture,all,0.03525417659557101,Secondary use: agriculture
+lightgbm_tuned,has_secondary_use_hotel,all,0.011770522785434846,Secondary use: hotel
+lightgbm_tuned,has_secondary_use_rental,all,0.008802687674438007,Secondary use: rental
+lightgbm_tuned,has_secondary_use_institution,all,0.001125212767970338,Secondary use: institution
+lightgbm_tuned,has_secondary_use_school,all,0.0004905188200287862,Secondary use: school
+lightgbm_tuned,has_secondary_use_industry,all,0.001519709708663553,Secondary use: industry
+lightgbm_tuned,has_secondary_use_health_post,all,0.0004070372044214375,Secondary use: health post
+lightgbm_tuned,has_secondary_use_gov_office,all,0.0007028954856547155,Secondary use: government office
+lightgbm_tuned,has_secondary_use_use_police,all,7.017559138998399e-05,Secondary use: police
+lightgbm_tuned,has_secondary_use_other,all,0.003989243065076151,Secondary use: other
+xgboost_tuned,geo_level_1_id,1,0.903136601037503,Region (geo level 1)
+xgboost_tuned,geo_level_2_id,1,0.24074545794051375,Sub-region (geo level 2)
+xgboost_tuned,geo_level_3_id,1,0.13883280449613813,Locality (geo level 3)
+xgboost_tuned,count_floors_pre_eq,1,0.13873652825205937,Number of floors
+xgboost_tuned,age,1,0.39138060197665037,Building age (years)
+xgboost_tuned,area_percentage,1,0.06245298961608642,Footprint area (normalized)
+xgboost_tuned,height_percentage,1,0.08809449307568575,Height (normalized)
+xgboost_tuned,land_surface_condition,1,0.030882601949173933,Land surface condition
+xgboost_tuned,foundation_type,1,0.2773826586525937,Foundation type
+xgboost_tuned,roof_type,1,0.08095843119596448,Roof type
+xgboost_tuned,ground_floor_type,1,0.10955705028540774,Ground floor type
+xgboost_tuned,other_floor_type,1,0.1162368231581193,Upper floor type
+xgboost_tuned,position,1,0.029338916009859394,Position
+xgboost_tuned,plan_configuration,1,0.011238006010949982,Plan configuration
+xgboost_tuned,has_superstructure_adobe_mud,1,0.06025603654377519,Superstructure: adobe/mud
+xgboost_tuned,has_superstructure_mud_mortar_stone,1,0.35419811626449227,Superstructure: mud-mortar stone
+xgboost_tuned,has_superstructure_stone_flag,1,0.04127705254851034,Superstructure: stone
+xgboost_tuned,has_superstructure_cement_mortar_stone,1,0.003037865711785571,Superstructure: cement-mortar stone
+xgboost_tuned,has_superstructure_mud_mortar_brick,1,0.0165528940841863,Superstructure: mud-mortar brick
+xgboost_tuned,has_superstructure_cement_mortar_brick,1,0.03706548382866822,Superstructure: cement-mortar brick
+xgboost_tuned,has_superstructure_timber,1,0.06388230550101288,Superstructure: timber
+xgboost_tuned,has_superstructure_bamboo,1,0.013255616301578994,Superstructure: bamboo
+xgboost_tuned,has_superstructure_rc_non_engineered,1,0.011021874456955266,"Superstructure: RC, non-engineered"
+xgboost_tuned,has_superstructure_rc_engineered,1,0.01283133265100696,"Superstructure: RC, engineered"
+xgboost_tuned,has_superstructure_other,1,0.011539973902695783,Superstructure: other
+xgboost_tuned,legal_ownership_status,1,0.008219872044115197,Legal ownership status
+xgboost_tuned,count_families,1,0.08257353974578437,Families living in building
+xgboost_tuned,has_secondary_use,1,0.012636161755345801,Has secondary use
+xgboost_tuned,has_secondary_use_agriculture,1,0.011270243181289333,Secondary use: agriculture
+xgboost_tuned,has_secondary_use_hotel,1,0.0070392261018338105,Secondary use: hotel
+xgboost_tuned,has_secondary_use_rental,1,0.004349736550888702,Secondary use: rental
+xgboost_tuned,has_secondary_use_institution,1,0.0004569303741664044,Secondary use: institution
+xgboost_tuned,has_secondary_use_school,1,0.00012840722046094015,Secondary use: school
+xgboost_tuned,has_secondary_use_industry,1,0.0009434931769363629,Secondary use: industry
+xgboost_tuned,has_secondary_use_health_post,1,2.7545523367052737e-06,Secondary use: health post
+xgboost_tuned,has_secondary_use_gov_office,1,0.0,Secondary use: government office
+xgboost_tuned,has_secondary_use_use_police,1,0.0,Secondary use: police
+xgboost_tuned,has_secondary_use_other,1,0.002746578054589918,Secondary use: other
+xgboost_tuned,geo_level_1_id,2,0.2961792203083343,Region (geo level 1)
+xgboost_tuned,geo_level_2_id,2,0.15070065731218782,Sub-region (geo level 2)
+xgboost_tuned,geo_level_3_id,2,0.08182882562753366,Locality (geo level 3)
+xgboost_tuned,count_floors_pre_eq,2,0.018993350576172997,Number of floors
+xgboost_tuned,age,2,0.04795629168198648,Building age (years)
+xgboost_tuned,area_percentage,2,0.06315099974364675,Footprint area (normalized)
+xgboost_tuned,height_percentage,2,0.030794735353394935,Height (normalized)
+xgboost_tuned,land_surface_condition,2,0.016674546196456596,Land surface condition
+xgboost_tuned,foundation_type,2,0.019968210957229643,Foundation type
+xgboost_tuned,roof_type,2,0.023163240516861652,Roof type
+xgboost_tuned,ground_floor_type,2,0.02208029382042134,Ground floor type
+xgboost_tuned,other_floor_type,2,0.06780874814429858,Upper floor type
+xgboost_tuned,position,2,0.04029752159982388,Position
+xgboost_tuned,plan_configuration,2,0.00985138837441487,Plan configuration
+xgboost_tuned,has_superstructure_adobe_mud,2,0.01041607776258952,Superstructure: adobe/mud
+xgboost_tuned,has_superstructure_mud_mortar_stone,2,0.024448110251353863,Superstructure: mud-mortar stone
+xgboost_tuned,has_superstructure_stone_flag,2,0.004039490055363649,Superstructure: stone
+xgboost_tuned,has_superstructure_cement_mortar_stone,2,0.006882908196689096,Superstructure: cement-mortar stone
+xgboost_tuned,has_superstructure_mud_mortar_brick,2,0.022996156486814287,Superstructure: mud-mortar brick
+xgboost_tuned,has_superstructure_cement_mortar_brick,2,0.02224186130652597,Superstructure: cement-mortar brick
+xgboost_tuned,has_superstructure_timber,2,0.02114624926101701,Superstructure: timber
+xgboost_tuned,has_superstructure_bamboo,2,0.008189977545765488,Superstructure: bamboo
+xgboost_tuned,has_superstructure_rc_non_engineered,2,0.0035301178742098726,"Superstructure: RC, non-engineered"
+xgboost_tuned,has_superstructure_rc_engineered,2,0.004993855197365201,"Superstructure: RC, engineered"
+xgboost_tuned,has_superstructure_other,2,0.0025618800203352295,Superstructure: other
+xgboost_tuned,legal_ownership_status,2,0.005860574227744809,Legal ownership status
+xgboost_tuned,count_families,2,0.016535450239439888,Families living in building
+xgboost_tuned,has_secondary_use,2,0.027090703610449417,Has secondary use
+xgboost_tuned,has_secondary_use_agriculture,2,0.010128500434416174,Secondary use: agriculture
+xgboost_tuned,has_secondary_use_hotel,2,0.0022617489457611327,Secondary use: hotel
+xgboost_tuned,has_secondary_use_rental,2,0.0008336620893108147,Secondary use: rental
+xgboost_tuned,has_secondary_use_institution,2,0.00010838930266982061,Secondary use: institution
+xgboost_tuned,has_secondary_use_school,2,0.0001145769903640229,Secondary use: school
+xgboost_tuned,has_secondary_use_industry,2,0.00025060092295267963,Secondary use: industry
+xgboost_tuned,has_secondary_use_health_post,2,0.00011758680603979883,Secondary use: health post
+xgboost_tuned,has_secondary_use_gov_office,2,0.00011418447448486404,Secondary use: government office
+xgboost_tuned,has_secondary_use_use_police,2,2.1074107701679167e-05,Secondary use: police
+xgboost_tuned,has_secondary_use_other,2,0.0006358416036004086,Secondary use: other
+xgboost_tuned,geo_level_1_id,3,0.5428853396560124,Region (geo level 1)
+xgboost_tuned,geo_level_2_id,3,0.1516018143100664,Sub-region (geo level 2)
+xgboost_tuned,geo_level_3_id,3,0.08696591995098424,Locality (geo level 3)
+xgboost_tuned,count_floors_pre_eq,3,0.0299514608887559,Number of floors
+xgboost_tuned,age,3,0.11848443412022898,Building age (years)
+xgboost_tuned,area_percentage,3,0.06863537036266135,Footprint area (normalized)
+xgboost_tuned,height_percentage,3,0.037113619783592004,Height (normalized)
+xgboost_tuned,land_surface_condition,3,0.016568460335726013,Land surface condition
+xgboost_tuned,foundation_type,3,0.13324213299746437,Foundation type
+xgboost_tuned,roof_type,3,0.060680616840495076,Roof type
+xgboost_tuned,ground_floor_type,3,0.13411282139437294,Ground floor type
+xgboost_tuned,other_floor_type,3,0.0508899134654017,Upper floor type
+xgboost_tuned,position,3,0.040561261828383974,Position
+xgboost_tuned,plan_configuration,3,0.016500222830717642,Plan configuration
+xgboost_tuned,has_superstructure_adobe_mud,3,0.009078083989709376,Superstructure: adobe/mud
+xgboost_tuned,has_superstructure_mud_mortar_stone,3,0.0754173731777235,Superstructure: mud-mortar stone
+xgboost_tuned,has_superstructure_stone_flag,3,0.013571827523762476,Superstructure: stone
+xgboost_tuned,has_superstructure_cement_mortar_stone,3,0.010639375005707007,Superstructure: cement-mortar stone
+xgboost_tuned,has_superstructure_mud_mortar_brick,3,0.016427040178166135,Superstructure: mud-mortar brick
+xgboost_tuned,has_superstructure_cement_mortar_brick,3,0.07221994183942443,Superstructure: cement-mortar brick
+xgboost_tuned,has_superstructure_timber,3,0.03307941864290915,Superstructure: timber
+xgboost_tuned,has_superstructure_bamboo,3,0.011531845737222466,Superstructure: bamboo
+xgboost_tuned,has_superstructure_rc_non_engineered,3,0.008406927784301115,"Superstructure: RC, non-engineered"
+xgboost_tuned,has_superstructure_rc_engineered,3,0.0049636494482540455,"Superstructure: RC, engineered"
+xgboost_tuned,has_superstructure_other,3,0.0043161137215713095,Superstructure: other
+xgboost_tuned,legal_ownership_status,3,0.006320517307826384,Legal ownership status
+xgboost_tuned,count_families,3,0.012530850346016177,Families living in building
+xgboost_tuned,has_secondary_use,3,0.030964386546381867,Has secondary use
+xgboost_tuned,has_secondary_use_agriculture,3,0.005473175213960576,Secondary use: agriculture
+xgboost_tuned,has_secondary_use_hotel,3,0.0031672815971731326,Secondary use: hotel
+xgboost_tuned,has_secondary_use_rental,3,0.0021535675604257678,Secondary use: rental
+xgboost_tuned,has_secondary_use_institution,3,0.0002422748112985573,Secondary use: institution
+xgboost_tuned,has_secondary_use_school,3,0.00015289210208866279,Secondary use: school
+xgboost_tuned,has_secondary_use_industry,3,0.000122448752332582,Secondary use: industry
+xgboost_tuned,has_secondary_use_health_post,3,4.916797103635417e-06,Secondary use: health post
+xgboost_tuned,has_secondary_use_gov_office,3,8.013506177303498e-06,Secondary use: government office
+xgboost_tuned,has_secondary_use_use_police,3,0.0,Secondary use: police
+xgboost_tuned,has_secondary_use_other,3,0.001341340167649355,Secondary use: other
+xgboost_tuned,geo_level_1_id,all,1.7422011610018497,Region (geo level 1)
+xgboost_tuned,geo_level_2_id,all,0.5430479295627679,Sub-region (geo level 2)
+xgboost_tuned,geo_level_3_id,all,0.30762755007465603,Locality (geo level 3)
+xgboost_tuned,count_floors_pre_eq,all,0.18768133971698825,Number of floors
+xgboost_tuned,age,all,0.5578213277788658,Building age (years)
+xgboost_tuned,area_percentage,all,0.1942393597223945,Footprint area (normalized)
+xgboost_tuned,height_percentage,all,0.15600284821267268,Height (normalized)
+xgboost_tuned,land_surface_condition,all,0.06412560848135654,Land surface condition
+xgboost_tuned,foundation_type,all,0.4305930026072877,Foundation type
+xgboost_tuned,roof_type,all,0.1648022885533212,Roof type
+xgboost_tuned,ground_floor_type,all,0.26575016550020203,Ground floor type
+xgboost_tuned,other_floor_type,all,0.23493548476781959,Upper floor type
+xgboost_tuned,position,all,0.11019769943806725,Position
+xgboost_tuned,plan_configuration,all,0.03758961721608249,Plan configuration
+xgboost_tuned,has_superstructure_adobe_mud,all,0.07975019829607408,Superstructure: adobe/mud
+xgboost_tuned,has_superstructure_mud_mortar_stone,all,0.45406359969356963,Superstructure: mud-mortar stone
+xgboost_tuned,has_superstructure_stone_flag,all,0.058888370127636466,Superstructure: stone
+xgboost_tuned,has_superstructure_cement_mortar_stone,all,0.020560148914181675,Superstructure: cement-mortar stone
+xgboost_tuned,has_superstructure_mud_mortar_brick,all,0.05597609074916672,Superstructure: mud-mortar brick
+xgboost_tuned,has_superstructure_cement_mortar_brick,all,0.13152728697461863,Superstructure: cement-mortar brick
+xgboost_tuned,has_superstructure_timber,all,0.11810797340493903,Superstructure: timber
+xgboost_tuned,has_superstructure_bamboo,all,0.03297743958456695,Superstructure: bamboo
+xgboost_tuned,has_superstructure_rc_non_engineered,all,0.022958920115466255,"Superstructure: RC, non-engineered"
+xgboost_tuned,has_superstructure_rc_engineered,all,0.022788837296626206,"Superstructure: RC, engineered"
+xgboost_tuned,has_superstructure_other,all,0.018417967644602323,Superstructure: other
+xgboost_tuned,legal_ownership_status,all,0.02040096357968639,Legal ownership status
+xgboost_tuned,count_families,all,0.11163984033124044,Families living in building
+xgboost_tuned,has_secondary_use,all,0.0706912519121771,Has secondary use
+xgboost_tuned,has_secondary_use_agriculture,all,0.02687191882966608,Secondary use: agriculture
+xgboost_tuned,has_secondary_use_hotel,all,0.012468256644768076,Secondary use: hotel
+xgboost_tuned,has_secondary_use_rental,all,0.007336966200625284,Secondary use: rental
+xgboost_tuned,has_secondary_use_institution,all,0.0008075944881347823,Secondary use: institution
+xgboost_tuned,has_secondary_use_school,all,0.0003958763129136258,Secondary use: school
+xgboost_tuned,has_secondary_use_industry,all,0.0013165428522216244,Secondary use: industry
+xgboost_tuned,has_secondary_use_health_post,all,0.0001252581554801395,Secondary use: health post
+xgboost_tuned,has_secondary_use_gov_office,all,0.00012219798066216754,Secondary use: government office
+xgboost_tuned,has_secondary_use_use_police,all,2.1074107701679167e-05,Secondary use: police
+xgboost_tuned,has_secondary_use_other,all,0.0047237598258396815,Secondary use: other
+catboost_default,geo_level_1_id,1,0.6122097135513219,Region (geo level 1)
+catboost_default,geo_level_2_id,1,0.08310415056170024,Sub-region (geo level 2)
+catboost_default,geo_level_3_id,1,0.03234197462485833,Locality (geo level 3)
+catboost_default,count_floors_pre_eq,1,0.09176893032162278,Number of floors
+catboost_default,age,1,0.2306578277587048,Building age (years)
+catboost_default,area_percentage,1,0.023637800087867186,Footprint area (normalized)
+catboost_default,height_percentage,1,0.04650229256926273,Height (normalized)
+catboost_default,land_surface_condition,1,0.027543257881947825,Land surface condition
+catboost_default,foundation_type,1,0.14662354444859552,Foundation type
+catboost_default,roof_type,1,0.06998363484361263,Roof type
+catboost_default,ground_floor_type,1,0.07740357284734903,Ground floor type
+catboost_default,other_floor_type,1,0.08250618821131797,Upper floor type
+catboost_default,position,1,0.043388773369020785,Position
+catboost_default,plan_configuration,1,0.011247196091254588,Plan configuration
+catboost_default,has_superstructure_adobe_mud,1,0.04830093072964089,Superstructure: adobe/mud
+catboost_default,has_superstructure_mud_mortar_stone,1,0.19025093250938274,Superstructure: mud-mortar stone
+catboost_default,has_superstructure_stone_flag,1,0.03555008770070649,Superstructure: stone
+catboost_default,has_superstructure_cement_mortar_stone,1,0.0026194382667933903,Superstructure: cement-mortar stone
+catboost_default,has_superstructure_mud_mortar_brick,1,0.02891575923901739,Superstructure: mud-mortar brick
+catboost_default,has_superstructure_cement_mortar_brick,1,0.046760064491040136,Superstructure: cement-mortar brick
+catboost_default,has_superstructure_timber,1,0.04313807465490405,Superstructure: timber
+catboost_default,has_superstructure_bamboo,1,0.006489333845446659,Superstructure: bamboo
+catboost_default,has_superstructure_rc_non_engineered,1,0.0013701953614537654,"Superstructure: RC, non-engineered"
+catboost_default,has_superstructure_rc_engineered,1,0.008687494919758898,"Superstructure: RC, engineered"
+catboost_default,has_superstructure_other,1,0.007535272216674835,Superstructure: other
+catboost_default,legal_ownership_status,1,0.002344041366360668,Legal ownership status
+catboost_default,count_families,1,0.04871723467709909,Families living in building
+catboost_default,has_secondary_use,1,0.01188237613564115,Has secondary use
+catboost_default,has_secondary_use_agriculture,1,0.014478279991884002,Secondary use: agriculture
+catboost_default,has_secondary_use_hotel,1,0.0015947293949738438,Secondary use: hotel
+catboost_default,has_secondary_use_rental,1,0.0024349188096000557,Secondary use: rental
+catboost_default,has_secondary_use_institution,1,0.0,Secondary use: institution
+catboost_default,has_secondary_use_school,1,6.847833391154294e-06,Secondary use: school
+catboost_default,has_secondary_use_industry,1,0.0,Secondary use: industry
+catboost_default,has_secondary_use_health_post,1,2.83751046510366e-06,Secondary use: health post
+catboost_default,has_secondary_use_gov_office,1,0.0,Secondary use: government office
+catboost_default,has_secondary_use_use_police,1,0.0,Secondary use: police
+catboost_default,has_secondary_use_other,1,0.0010383594122731162,Secondary use: other
+catboost_default,geo_level_1_id,2,0.1900108608958691,Region (geo level 1)
+catboost_default,geo_level_2_id,2,0.06616092804551423,Sub-region (geo level 2)
+catboost_default,geo_level_3_id,2,0.02702438639380032,Locality (geo level 3)
+catboost_default,count_floors_pre_eq,2,0.03507330117655075,Number of floors
+catboost_default,age,2,0.06697121472384865,Building age (years)
+catboost_default,area_percentage,2,0.040922067829179634,Footprint area (normalized)
+catboost_default,height_percentage,2,0.01955087736840765,Height (normalized)
+catboost_default,land_surface_condition,2,0.018438683831832635,Land surface condition
+catboost_default,foundation_type,2,0.012378153507786782,Foundation type
+catboost_default,roof_type,2,0.015383193922381204,Roof type
+catboost_default,ground_floor_type,2,0.03246130969165342,Ground floor type
+catboost_default,other_floor_type,2,0.07796925876458309,Upper floor type
+catboost_default,position,2,0.04572689316649427,Position
+catboost_default,plan_configuration,2,0.007710754254058071,Plan configuration
+catboost_default,has_superstructure_adobe_mud,2,0.02196742373266476,Superstructure: adobe/mud
+catboost_default,has_superstructure_mud_mortar_stone,2,0.04357986427781927,Superstructure: mud-mortar stone
+catboost_default,has_superstructure_stone_flag,2,0.009827543365824405,Superstructure: stone
+catboost_default,has_superstructure_cement_mortar_stone,2,0.003980256363775778,Superstructure: cement-mortar stone
+catboost_default,has_superstructure_mud_mortar_brick,2,0.02496625275450915,Superstructure: mud-mortar brick
+catboost_default,has_superstructure_cement_mortar_brick,2,0.02867831531248474,Superstructure: cement-mortar brick
+catboost_default,has_superstructure_timber,2,0.014992673781732063,Superstructure: timber
+catboost_default,has_superstructure_bamboo,2,0.0028960144394027257,Superstructure: bamboo
+catboost_default,has_superstructure_rc_non_engineered,2,0.0016428393335614973,"Superstructure: RC, non-engineered"
+catboost_default,has_superstructure_rc_engineered,2,0.0012558236641764381,"Superstructure: RC, engineered"
+catboost_default,has_superstructure_other,2,0.0025636321683498043,Superstructure: other
+catboost_default,legal_ownership_status,2,0.004839663018296467,Legal ownership status
+catboost_default,count_families,2,0.025465402919726005,Families living in building
+catboost_default,has_secondary_use,2,0.019272243462426786,Has secondary use
+catboost_default,has_secondary_use_agriculture,2,0.011491025672996076,Secondary use: agriculture
+catboost_default,has_secondary_use_hotel,2,0.0004823555605869192,Secondary use: hotel
+catboost_default,has_secondary_use_rental,2,0.0003724067101861476,Secondary use: rental
+catboost_default,has_secondary_use_institution,2,0.0,Secondary use: institution
+catboost_default,has_secondary_use_school,2,6.613049859259827e-06,Secondary use: school
+catboost_default,has_secondary_use_industry,2,0.0,Secondary use: industry
+catboost_default,has_secondary_use_health_post,2,5.641049615597585e-06,Secondary use: health post
+catboost_default,has_secondary_use_gov_office,2,0.0,Secondary use: government office
+catboost_default,has_secondary_use_use_police,2,0.0,Secondary use: police
+catboost_default,has_secondary_use_other,2,0.00020547257833328824,Secondary use: other
+catboost_default,geo_level_1_id,3,0.647042145355676,Region (geo level 1)
+catboost_default,geo_level_2_id,3,0.09914792421842542,Sub-region (geo level 2)
+catboost_default,geo_level_3_id,3,0.027496608087088623,Locality (geo level 3)
+catboost_default,count_floors_pre_eq,3,0.0567158798638024,Number of floors
+catboost_default,age,3,0.16470269138547008,Building age (years)
+catboost_default,area_percentage,3,0.05073870675556521,Footprint area (normalized)
+catboost_default,height_percentage,3,0.03301850744063992,Height (normalized)
+catboost_default,land_surface_condition,3,0.011422914973109523,Land surface condition
+catboost_default,foundation_type,3,0.13771175246353562,Foundation type
+catboost_default,roof_type,3,0.06928760696790653,Roof type
+catboost_default,ground_floor_type,3,0.1083055753550525,Ground floor type
+catboost_default,other_floor_type,3,0.03110375273876268,Upper floor type
+catboost_default,position,3,0.014096713029510965,Position
+catboost_default,plan_configuration,3,0.01731849682690436,Plan configuration
+catboost_default,has_superstructure_adobe_mud,3,0.02633350699693986,Superstructure: adobe/mud
+catboost_default,has_superstructure_mud_mortar_stone,3,0.14737830602602886,Superstructure: mud-mortar stone
+catboost_default,has_superstructure_stone_flag,3,0.02584983482998901,Superstructure: stone
+catboost_default,has_superstructure_cement_mortar_stone,3,0.0054122441393329515,Superstructure: cement-mortar stone
+catboost_default,has_superstructure_mud_mortar_brick,3,0.010364881495696516,Superstructure: mud-mortar brick
+catboost_default,has_superstructure_cement_mortar_brick,3,0.07543719903485126,Superstructure: cement-mortar brick
+catboost_default,has_superstructure_timber,3,0.040527714304919304,Superstructure: timber
+catboost_default,has_superstructure_bamboo,3,0.007463002000180526,Superstructure: bamboo
+catboost_default,has_superstructure_rc_non_engineered,3,0.0018112603057103783,"Superstructure: RC, non-engineered"
+catboost_default,has_superstructure_rc_engineered,3,0.007660333133254511,"Superstructure: RC, engineered"
+catboost_default,has_superstructure_other,3,0.005266643609693972,Superstructure: other
+catboost_default,legal_ownership_status,3,0.004644568919559134,Legal ownership status
+catboost_default,count_families,3,0.02417535483015897,Families living in building
+catboost_default,has_secondary_use,3,0.030770865142305166,Has secondary use
+catboost_default,has_secondary_use_agriculture,3,0.003931105774384937,Secondary use: agriculture
+catboost_default,has_secondary_use_hotel,3,0.0013219262556712096,Secondary use: hotel
+catboost_default,has_secondary_use_rental,3,0.0021073014398998984,Secondary use: rental
+catboost_default,has_secondary_use_institution,3,0.0,Secondary use: institution
+catboost_default,has_secondary_use_school,3,1.2769791677136161e-05,Secondary use: school
+catboost_default,has_secondary_use_industry,3,0.0,Secondary use: industry
+catboost_default,has_secondary_use_health_post,3,2.941334364233518e-06,Secondary use: health post
+catboost_default,has_secondary_use_gov_office,3,0.0,Secondary use: government office
+catboost_default,has_secondary_use_use_police,3,0.0,Secondary use: police
+catboost_default,has_secondary_use_other,3,0.001018241303635894,Secondary use: other
+catboost_default,geo_level_1_id,all,1.4492627198028671,Region (geo level 1)
+catboost_default,geo_level_2_id,all,0.24841300282563988,Sub-region (geo level 2)
+catboost_default,geo_level_3_id,all,0.08686296910574727,Locality (geo level 3)
+catboost_default,count_floors_pre_eq,all,0.18355811136197592,Number of floors
+catboost_default,age,all,0.4623317338680235,Building age (years)
+catboost_default,area_percentage,all,0.11529857467261204,Footprint area (normalized)
+catboost_default,height_percentage,all,0.0990716773783103,Height (normalized)
+catboost_default,land_surface_condition,all,0.057404856686889986,Land surface condition
+catboost_default,foundation_type,all,0.2967134504199179,Foundation type
+catboost_default,roof_type,all,0.15465443573390036,Roof type
+catboost_default,ground_floor_type,all,0.21817045789405495,Ground floor type
+catboost_default,other_floor_type,all,0.19157919971466372,Upper floor type
+catboost_default,position,all,0.10321237956502602,Position
+catboost_default,plan_configuration,all,0.03627644717221702,Plan configuration
+catboost_default,has_superstructure_adobe_mud,all,0.0966018614592455,Superstructure: adobe/mud
+catboost_default,has_superstructure_mud_mortar_stone,all,0.38120910281323084,Superstructure: mud-mortar stone
+catboost_default,has_superstructure_stone_flag,all,0.0712274658965199,Superstructure: stone
+catboost_default,has_superstructure_cement_mortar_stone,all,0.012011938769902121,Superstructure: cement-mortar stone
+catboost_default,has_superstructure_mud_mortar_brick,all,0.06424689348922305,Superstructure: mud-mortar brick
+catboost_default,has_superstructure_cement_mortar_brick,all,0.15087557883837613,Superstructure: cement-mortar brick
+catboost_default,has_superstructure_timber,all,0.09865846274155542,Superstructure: timber
+catboost_default,has_superstructure_bamboo,all,0.01684835028502991,Superstructure: bamboo
+catboost_default,has_superstructure_rc_non_engineered,all,0.004824295000725641,"Superstructure: RC, non-engineered"
+catboost_default,has_superstructure_rc_engineered,all,0.017603651717189847,"Superstructure: RC, engineered"
+catboost_default,has_superstructure_other,all,0.015365547994718612,Superstructure: other
+catboost_default,legal_ownership_status,all,0.011828273304216269,Legal ownership status
+catboost_default,count_families,all,0.09835799242698406,Families living in building
+catboost_default,has_secondary_use,all,0.0619254847403731,Has secondary use
+catboost_default,has_secondary_use_agriculture,all,0.029900411439265015,Secondary use: agriculture
+catboost_default,has_secondary_use_hotel,all,0.003399011211231973,Secondary use: hotel
+catboost_default,has_secondary_use_rental,all,0.0049146269596861015,Secondary use: rental
+catboost_default,has_secondary_use_institution,all,0.0,Secondary use: institution
+catboost_default,has_secondary_use_school,all,2.623067492755028e-05,Secondary use: school
+catboost_default,has_secondary_use_industry,all,0.0,Secondary use: industry
+catboost_default,has_secondary_use_health_post,all,1.1419894444934763e-05,Secondary use: health post
+catboost_default,has_secondary_use_gov_office,all,0.0,Secondary use: government office
+catboost_default,has_secondary_use_use_police,all,0.0,Secondary use: police
+catboost_default,has_secondary_use_other,all,0.002262073294242299,Secondary use: other
