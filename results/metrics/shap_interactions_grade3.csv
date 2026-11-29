@@ -1,0 +1,16 @@
+feature_a,feature_b,mean_abs_interaction,label_a,label_b
+geo_level_1_id,geo_level_2_id,0.16237006943433496,Region (geo level 1),Sub-region (geo level 2)
+geo_level_2_id,geo_level_3_id,0.05958181090447366,Sub-region (geo level 2),Locality (geo level 3)
+geo_level_1_id,geo_level_3_id,0.05571475291629041,Region (geo level 1),Locality (geo level 3)
+geo_level_1_id,age,0.04029173984695104,Region (geo level 1),Building age (years)
+geo_level_1_id,height_percentage,0.034952406602963275,Region (geo level 1),Height (normalized)
+geo_level_2_id,area_percentage,0.03077465214023827,Sub-region (geo level 2),Footprint area (normalized)
+geo_level_2_id,age,0.02946030559318793,Sub-region (geo level 2),Building age (years)
+geo_level_1_id,area_percentage,0.029419761813655097,Region (geo level 1),Footprint area (normalized)
+geo_level_1_id,foundation_type_r,0.0292136130827652,Region (geo level 1),"Foundation type: mud-mortar stone/brick (inferred, code r)"
+geo_level_1_id,has_superstructure_mud_mortar_stone,0.02821021801876913,Region (geo level 1),Superstructure: mud-mortar stone
+geo_level_2_id,height_percentage,0.025698548767693195,Sub-region (geo level 2),Height (normalized)
+age,has_superstructure_mud_mortar_stone,0.025409651547912405,Building age (years),Superstructure: mud-mortar stone
+geo_level_1_id,has_superstructure_timber,0.025354188661434192,Region (geo level 1),Superstructure: timber
+geo_level_2_id,has_superstructure_timber,0.025215979083878876,Sub-region (geo level 2),Superstructure: timber
+geo_level_3_id,area_percentage,0.02395485736881203,Locality (geo level 3),Footprint area (normalized)

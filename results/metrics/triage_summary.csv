@@ -1,0 +1,9 @@
+metric,value
+model,lightgbm_tuned
+holdout_buildings,52121
+grade3_share,0.3346827574298267
+ece_top_label,0.008698067117939388
+band_vs_argmax_disagreement,0.12737668118416762
+band_accuracy,0.73304426238944
+argmax_accuracy,0.7505803802689894
+grade3_under_triaged_argmax,0.3613276771382711
