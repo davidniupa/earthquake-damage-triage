@@ -10,18 +10,17 @@ It started as a LightGBM notebook for a paper. This repo is the cleaned-up versi
 boosting libraries plus baselines, a triage score with explicit thresholds, a test on regions the
 model hasn't seen, and SHAP. Everything runs on a laptop CPU.
 
+**Acknowledgments:**
+I am grateful to Hamid Foroughi for his mentorship, technical guidance, and continued support throughout this research. 
+
+I thank the University of California for supporting this work through the UC Student Development Award and the UC Undergraduate Research Travel Award.
+
 **Paper:** [Interpretable Gradient Boosting for Post-Earthquake Building Triage: Evidence from the
 2015 Gorkha, Nepal Earthquake](Niu_Foroughi_2026_Earthquake_Triage_Paper.pdf) (YiChen Niu and
 Hamid Foroughi). This is an updated version of the work presented at the Seismological Society of
 America 2026 Annual Meeting, rewritten around the results in this repo. The paper reports the
 default LightGBM (the original configuration); the numbers below use the tuned model, so they are
 slightly higher.
-
-
-**Acknowledgments:**
-I am grateful to Hamid Foroughi for his mentorship, technical guidance, and continued support throughout this research. 
-
-I thank the University of California for supporting this work through the UC Student Development Award and the UC Undergraduate Research Travel Award.
 
 ![Triage operating curve](results/figures/triage_operating_curve.png)
 
