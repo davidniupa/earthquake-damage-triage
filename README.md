@@ -11,6 +11,7 @@ boosting libraries plus baselines, a triage score with explicit thresholds, a te
 model hasn't seen, and SHAP. Everything runs on a laptop CPU.
 
 **Acknowledgments:**
+
 I am grateful to Hamid Foroughi for his mentorship, technical guidance, and continued support throughout this research. 
 
 I thank the University of California for supporting this work through the UC Student Development Award and the UC Undergraduate Research Travel Award.
