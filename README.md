@@ -17,6 +17,12 @@ America 2026 Annual Meeting, rewritten around the results in this repo. The pape
 default LightGBM (the original configuration); the numbers below use the tuned model, so they are
 slightly higher.
 
+
+**Acknowledgments:**
+I am grateful to Hamid Foroughi for his mentorship, technical guidance, and continued support throughout this research. 
+
+I thank the University of California for supporting this work through the UC Student Development Award and the UC Undergraduate Research Travel Award.
+
 ![Triage operating curve](results/figures/triage_operating_curve.png)
 
 If you only inspect the buildings the model labels grade 3, you miss 36% of the actual grade-3
